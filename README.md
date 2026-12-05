@@ -98,8 +98,7 @@
 <p align="center">
   <b>QQ / 微信：68110923</b><br>
   <span style="color: #e53935; font-weight: 700;">仅防丢备用，不聊天</span><br>
-  <span style="color: var(--accent);">🌐 Revolt 社群：<a href="https://app.revolt.chat/" target="_blank" style="color:var(--accent)">app.revolt.chat</a> 添加好友 68110923#4558</span><br>
-  <span style="color: #999;">日常交流、试用、正式群都在这里</span><br>
+  <span style="color: var(--accent);">🌐 咨询 / 试用：<a href="https://68110923.github.io/xunlongjue-doc/index.html" target="_blank" style="color:var(--accent)">前往寻龙诀 PRO 官网</a>（看板试用 188 元 / 永久看板 1888 元）</span><br>
   <span style="color: #e53935; font-size: 12px;">⚠️ 微信仅添加付费用户，未付费请勿添加，防止添加好友频繁</span><br>
   <span style="color: #e53935; font-size: 12px;">⚠️ 微信/QQ 有关股票、交易、拉群等敏感信息一律不回复，防止被封号</span><br>
   <span style="color: var(--accent);">🔐 登录看板：<a href="https://xunlongjue.68110923.xyz/" target="_blank" style="color:var(--accent)">xunlongjue.68110923.xyz</a></span>
@@ -112,7 +111,7 @@
 
 ### ❤️ 购买源码
 
-扫码付款时，备注你的微信/QQ 即可，收到后加我 Revolt，我拉你进群、发部署教程：
+购买前咨询 / 试用请前往 PRO 官网；经典版源码付款时备注微信/QQ，收到后我发部署教程：
 
 <div align="center">
   <table>
@@ -144,7 +143,7 @@
 </p>
 
 ```
-📦 购买源码 → 收到部署教程 → 拉你进 Revolt 群
+📦 购买源码 → 收到部署教程 → 前往 PRO 官网咨询 / 开通
 ├─ 自己部署 — 跟着教程走，免费
 └─ 远程协助 — 我远程帮你搞定（约2小时）
 
@@ -254,20 +253,13 @@
 ### 怎么加入？
 
 <details>
-<summary><b>Revolt 是什么？怎么注册？</b></summary>
-<p>Revolt 是一个开源的网页聊天软件，类似 Discord。不用下载安装，打开 <a href="https://app.revolt.chat/" target="_blank">app.revolt.chat</a> 注册账号就能用。试用群、正式群、日常交流都在这里。注册流程看下面这 5 张图：</p>
-<p>
-  <img src="media/进群流程/步骤1.webp" width="240" />
-  <img src="media/进群流程/步骤2.webp" width="240" />
-  <img src="media/进群流程/步骤3.webp" width="240" />
-  <img src="media/进群流程/步骤4.webp" width="240" />
-  <img src="media/进群流程/步骤5.webp" width="240" />
-</p>
+<summary><b>去哪里咨询 / 试用？</b></summary>
+<p>新用户请前往 <a href="https://68110923.github.io/xunlongjue-doc/index.html" target="_blank">寻龙诀 PRO 官网</a>：看板试用 188 元 / 7 个交易日，永久看板 1888 元，源码版 2888 元；不需要自己部署。经典版源码售后可在付款后通过微信/QQ 联系。</p>
 </details>
 
 <details>
 <summary><b>怎么试用？试用多久？有什么限制？</b></summary>
-<p>试用期为 <strong>5~7 个交易日</strong>，每个用户限试用一次。<strong>试用期内推送命中不足 2 只涨停，试用期自动延长，抓到为止。</strong>试用期间每天在群里看推送结果，<strong>不包含源码</strong>。满意再买源码，<strong>试用期内购买可全额抵扣 188 元</strong>（1888 → 1700），试用期结束则不再抵扣。</p>
+<p>试用期为 <strong>5~7 个交易日</strong>，每个用户限试用一次。<strong>试用期内推送命中不足 2 只涨停，试用期自动延长，抓到为止。</strong>试用期间每天在看板看推送结果，<strong>不包含源码</strong>。满意再买源码，<strong>试用期内购买可全额抵扣 188 元</strong>（1888 → 1700），试用期结束则不再抵扣。</p>
 </details>
 
 <details>
@@ -280,7 +272,7 @@
 <p>三条路任选：</p>
 <p>① <strong>自己部署</strong> —— 部署到你自己的电脑或云服务器（推荐，24小时在线），照着教程走，免费</p>
 <p>② <strong>远程协助</strong> —— 花 200 元我远程帮你搞定（约 2 小时）</p>
-<p>③ <strong>不部署只看结果</strong> —— 我拉你进 Revolt 群，群里已有几位用户和你一样没部署，每天早上 <strong>9:28</strong> 左右我把推送结果截图发到群里，你直接看就行</p>
+<p>③ <strong>不部署只看结果</strong> —— 前往 PRO 官网开通看板试用 / 永久看板，每天早上直接在看板看推送与复盘，不需要部署</p>
 <p>买云服务器的话，以下两款比自己电脑一年电费还便宜：</p>
 <p>☁️ <strong>腾讯云</strong> — <b>99 元/年</b>，买一年送三个月，相当于 <b>99 元 15 个月</b>：<a href="https://curl.qcloud.com/ucrFUOFD" target="_blank">https://curl.qcloud.com/ucrFUOFD</a></p>
 <p>☁️ <strong>阿里云</strong> — <b>38 元/年</b>（需抢购），<b>99 元/年</b>（不用抢）：<a href="https://www.aliyun.com/minisite/goods?userCode=scuhon0q" target="_blank">https://www.aliyun.com/minisite/goods?userCode=scuhon0q</a></p>
@@ -403,7 +395,7 @@
 
 ### V20260731 (2026-07-31)
 - ⏰ **早盘推送时间提前** — 推送从 9:26 提前至 9:25，避开定时轮询相位延迟，确保 9:26 前准时开跑。
-- 📱 **进群流程图上线** — 五步进群流程截图放入 README 与网页 FAQ 的试用群问答中，点开即看，不占版面。
+- 🌐 **PRO 导流入口上线** — 老版页面增加新版 PRO 的价格与咨询入口。
 
 ### V20260730 (2026-07-30)
 - 🎯 **涨跌停改用交易所公式** — 不再依赖 is_limit_up / pct 硬阈值，直接用收盘价与涨跌停价比较判定，自动适配各板块幅度（主板±10%、创业板/科创板±20%），并排除 ST。消除阈值误判和漏判。
